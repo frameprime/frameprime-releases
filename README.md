@@ -4,6 +4,7 @@ Public release documentation and product evolution.
 
 | Release | Published scope |
 | --- | --- |
+| v0.1.4 | Pricing and Credit updates, return to generation progress and improved Library playback. [Details](https://github.com/frameprime/showcase/blob/main/docs/track-record.md) |
 | v0.1.3 | Personal dictionaries and supported subtitle-file export. |
 | v0.1.2 | Improvements to onboarding, consent, free translation Preview and post-copy review. |
 | v0.1.1 | Standard MP4 input up to 4 GB / 270 minutes under documented conditions. |
