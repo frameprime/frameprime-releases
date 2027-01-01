@@ -1,14 +1,17 @@
-# FramePrime Releases
+# FramePrime releases
 
-Public release documentation and product evolution.
+This index tracks public product changes. Dates follow Japan Standard Time. See the [verification record](https://github.com/frameprime/showcase/blob/main/docs/track-record.md) for test conditions and the [product specification](https://frameprime.app/public-canonical/) for current limits.
 
-| Release | Published scope |
-| --- | --- |
-| v0.1.4 | Pricing and Credit updates, improved generation progress and Library playback; destination-specific X drafts and copy, caption/text correction learning, and evidence-linked Growth improvement. Production path deployed; full routine-use learning cycle and outcome uplift under evaluation. [Growth](https://github.com/frameprime/showcase/blob/main/docs/growth.md) · [Details](https://github.com/frameprime/showcase/blob/main/docs/track-record.md) |
-| v0.1.3 | Personal dictionaries and supported subtitle-file export. |
-| v0.1.2 | Improvements to onboarding, consent, free translation Preview and post-copy review. |
-| v0.1.1 | Standard MP4 input up to 4 GB / 270 minutes under documented conditions. |
+| Version | Date | Change |
+| --- | --- | --- |
+| v0.1.4 | 2027-01-01 | Revised plans and Credit allowances, progress recovery, Library playback and [account-specific post preparation](https://github.com/frameprime/showcase/blob/main/docs/growth.md). |
+| v0.1.3 | 2026-12-27 | Personal dictionaries and SRT and WebVTT export. |
+| v0.1.2 | 2026-12-15 | First sign-in, consent, translation Preview and post review. |
+| v0.1.1 | 2026-12-07 | Standard MP4 support up to 4 GB and 270 minutes. |
+| v0.1.0 | 2026-11-30 | Multilingual captions and project management. |
+| v0.0.4 | 2026-11-26 | Long-form processing and faster generation. |
+| v0.0.3 | 2026-11-25 | Caption checks and recovery from rendering stalls. |
+| v0.0.2 | 2026-11-24 | Studio revisions and export. |
+| v0.0.1 | 2026-11-22 | Public launch. |
 
-See the [official product documentation](https://github.com/frameprime/showcase) for full release notes, historical context, limitations and production validation. For current availability and conditions, use the [Public Canonical](https://frameprime.app/public-canonical/).
-
-This index summarizes published releases; it is not a software distribution repository.
+[Product documentation](https://github.com/frameprime/showcase)
